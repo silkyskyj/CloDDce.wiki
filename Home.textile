@@ -27,7 +27,7 @@ Fixed:
 *If there is a release, it will be done on the weekend. If there is a problem, please revert to the old version and use it for a while.
 
 *[CurrentBugs]*
- - The mission conversion and import function should error out missions with duplicate squadrons, but imports them as a success. (In IL2DCE, the number of Flights is set randomly, so only one AirGroup can participate in one Squadron.)
+ - 
 
 *[Overview]*
 This is the silkyskyj version of IL2DCE.
