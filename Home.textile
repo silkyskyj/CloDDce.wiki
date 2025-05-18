@@ -2,17 +2,17 @@ A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover 
 "https://github.com/silkyskyj/il2dce/releases":https://github.com/silkyskyj/il2dce/releases
 
 Added:
-  Campaign Progress Mode(and Random/Repeat).
-  Ability to convert and import standard CloD campaigns.
-  Maps change depending on the battle date (the English_Channel_1940/Autumn/Winter map season changes in the attached sample and convert/import mission).
-  select battle start time range in Dynamic campaign page.
-  select date in Dynamic Quick Mission page.
+  * Campaign Progress Mode(and Random/Repeat).
+  * Ability to convert and import standard CloD campaigns.
+  * Maps change depending on the battle date (the English_Channel_1940/Autumn/Winter map season changes in the attached sample and convert/import mission).
+  * select battle start time range in Dynamic campaign page.
+  * select date in Dynamic Quick Mission page.
 
 Changed:
-  Mission Import & Conversion Logic(Weapons info is null case/Duplicate Squadron)
+  * Mission Import & Conversion Logic(Weapons info is null case/Duplicate Squadron).
 
 Fixed:
-  Some minor issues.
+  * Some minor issues.
 
 (v0.7.2) I recommend importing standard CloD campaigns as a campaign rather than as individual mission files. (As the number of missions and folders increases, the UI may become slower)
 
