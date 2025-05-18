@@ -66,7 +66,7 @@ I'm very sorry, but please use this product only if you understand these points.
  - Spawn Parked <- v0.6.0
  - Initial AirGroup Skill (system default or custom skills) 19 in total + user-defined (can be set in il2dce's conf.ini file) <- v0.6.0
  - Progress (AnyTime/Daily/AnyDay/AnyDayAnyTime) <- v0.6.0
- - Battle start time range <- v0.7.2
+ - Battle start time range <- v0.7.2
 
 2. The following items can be selected and set in Dynamic Quick Mission.
  - Campaign (mission file for IL2DCE)
@@ -81,7 +81,7 @@ I'm very sorry, but please use this product only if you understand these points.
  - Spawn type [idle/Parked/AirStart(Altitude)]
  - Spawn Speed
  - Fuel % value (5% increments)
- - Date <- v0.7.2
+ - Date <- v0.7.2
  - Time
  - Weather
  - Cloud Altitude
@@ -119,6 +119,7 @@ Sample mission (7 mission files)
  - Steppe.Tobruk - *All Air Forces
  - Supply Wars - Royal Air Force/Lufutwaffe/Regia Aeronautica
  - Supply Wars.Tobruk - *Royal Air Force/Armee de l'air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica
+ - Transfer - Royal Air Force/Lufutwaffe (Sample of Multiple mission file & Map Change) <- v0.7.2
  *Requires Tobruk DLC
 
 *[System Requirements]*
