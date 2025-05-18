@@ -60,7 +60,7 @@ I'm very sorry, but please use this product only if you understand these points.
  - Rank
  - PilotName
  - Campaign (mission file for IL2DCE)
- - Campaign Mode (Repeat/Progress/Random/...) <- v0.7.2
+ - Campaign Mode (Repeat/Progress/Random/...) <- v0.7.2
  - Air Group
  - Filter display function for existing career list (Filter Army/Air Force/Campaign/StrictMode/Playabe/Aircraft & Sort Logic) <- v0.6.4 Update
  - Strict Mode <- v0.6.0
