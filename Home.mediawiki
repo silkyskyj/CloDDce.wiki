@@ -1,12 +1,12 @@
-A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings Release (Current Version 0.7.1 05/10/2025) 
+A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings Release (Current Version 0.7.1 05/10/2025) 
 https://github.com/silkyskyj/il2dce/releases
 
 Added:
-  Bulgarian Air Force and Air Force of the Independent State of Croatia in Select Air Force.
-  User interface (UI) for specifying folders and files for the mission conversion and import function.
+  Bulgarian Air Force and Air Force of the Independent State of Croatia in Select Air Force.
+  User interface (UI) for specifying folders and files for the mission conversion and import function.
 
 Fixed:
-  Some of the names of Air Force and Air Group that have been expanded and added independently.
+  Some of the names of Air Force and Air Group that have been expanded and added independently.
 
 (v0.7.1) If you want to use your own AirGroup names in the future, please set them in each [*.AirGroupKeys] section of AirGroupInfo.ini in each campaign folder (in Program Files). Reference: Cross v Roundel.Tobruk, Steppe.Tobruk
 
@@ -17,14 +17,14 @@ Fixed:
 *There are cases where files are not properly overwritten by the installer. I recommend uninstalling the old version -> deleting the IL2DCE folder in Program Files -> reinstalling.
 *please re-import any mission files that you have previously imported.
 
-* [Kill count may differ from game default] sorry, since the method for counting the number of kills in the game has not been made public, we cannot guarantee that the numbers will be the same. The calculation method is different.This is the current specification of IL2DCE. If you don't like this number, please use CloD PlayerStat API statType 1. 
+* [Kill count may differ from game default] sorry, since the method for counting the number of kills in the game has not been made public, we cannot guarantee that the numbers will be the same. The calculation method is different.This is the current specification of IL2DCE. If you don't like this number, please use CloD PlayerStat API statType 1. 
 
-04/22/2025 In the future, please refrain from posting any bugs or similar posts that have no evidence of the bugs described in this topic, as I cannot determine whether they are bugs, misunderstandings, or other reasons.  If you post something like that or if you do not understand that it is AGPL, I may hide it, so we appreciate your understanding.
+04/22/2025 In the future, please refrain from posting any bugs or similar posts that have no evidence of the bugs described in this topic, as I cannot determine whether they are bugs, misunderstandings, or other reasons.  If you post something like that or if you do not understand that it is AGPL, I may hide it, so we appreciate your understanding.
 
 * If there is a release, it will be done on the weekend. If there is a problem, please revert to the old version and use it for a while.
 
-[Current Bugs]
- - The mission conversion and import function should error out missions with duplicate squadrons, but imports them as a success. (In IL2DCE, the number of Flights is set randomly, so only one AirGroup can participate in one Squadron.)
+[CurrentBugs]
+ - The mission conversion and import function should error out missions with duplicate squadrons, but imports them as a success. (In IL2DCE, the number of Flights is set randomly, so only one AirGroup can participate in one Squadron.)
 
 This is the silkyskyj version of IL2DCE.
 
@@ -48,85 +48,84 @@ Main functions
 1. Dynamic Campaign
 2. Dynamic Quick Misson
 
-1. In Dynamic Campaign, you can select and set the following items. 
+1. In Dynamic Campaign, you can select and set the following items. 
 
 Career
- - Army (Red/Blue)
- - Air Force (*)
- - Rank
- - PilotName
- - Campaign (mission file for IL2DCE)
- - Air Group
- - Filter display function for existing career list (Filter Army/Air Force/Campaign/StrictMode/Playabe/Aircraft & Sort Logic) <- v0.6.4 Update
- - Strict Mode <- v0.6.0
- - Spawn Parked <- v0.6.0
- - Initial AirGroup Skill (system default or custom skills) 19 in total + user-defined (can be set in il2dce's conf.ini file) <- v0.6.0
- - Progress (AnyTime/Daily/AnyDay/AnyDayAnyTime) <- v0.6.0
+ - Army (Red/Blue)
+ - Air Force (*)
+ - Rank
+ - PilotName
+ - Campaign (mission file for IL2DCE)
+ - Air Group
+ - Filter display function for existing career list (Filter Army/Air Force/Campaign/StrictMode/Playabe/Aircraft & Sort Logic) <- v0.6.4 Update
+ - Strict Mode <- v0.6.0
+ - Spawn Parked <- v0.6.0
+ - Initial AirGroup Skill (system default or custom skills) 19 in total + user-defined (can be set in il2dce's conf.ini file) <- v0.6.0
+ - Progress (AnyTime/Daily/AnyDay/AnyDayAnyTime) <- v0.6.0
 
 2. The following items can be selected and set in Dynamic Quick Mission.
 
- - Campaign (mission file for IL2DCE)
- - Army (Red/Blue)
- - Air Force (*)
- - Rank
- - Air Group
- - Skill (system default or custom skills) 19 in total + user-defined (can be set in il2dce's conf.ini file)
- - Mission Type
+ - Campaign (mission file for IL2DCE)
+ - Army (Red/Blue)
+ - Air Force (*)
+ - Rank
+ - Air Group
+ - Skill (system default or custom skills) 19 in total + user-defined (can be set in il2dce's conf.ini file)
+ - Mission Type
+ - Flight (count & size) <- v0.5.4
+ - Formation <- v0.5.5
+ - Spawn type [idle/Parked/AirStart(Altitude)]
+ - Spawn Speed
+ - Fuel % value (5% increments)
+ - Time
+ - Weather
+ - Cloud Altitude
 
- - Flight (count & size) <- v0.5.4
-
- - Formation <- v0.5.5
-
- - Spawn type [idle/Parked/AirStart(Altitude)]
- - Spawn Speed
- - Fuel % value (5% increments)
- - Time
- - Weather
- - Cloud Altitude
-
- (*)Air Force
-     Red: Royal Air Force/Armee de l'air/United States Army Air Forces/Soviet Air Force/Air Force of Polish government-in-exile/Air Force of Czechoslovak government-in-exile/Royal Netherlands Air Force/Belgian Air Component
-     Blue: Lufutwaffe/Regia Aeronautica/Royal Hungarian Air Force/Royal Romanian Air Force/Finissh Air Force/Slovak Air Force/Bulgarian Air Force/Air Force of the Independent State of Croatia
-     *Mission files and configuration files must be compatible with your own extensions. Please refer to the included sample missions.
+ (*)Air Force
+     Red: Royal Air Force/Armee de l'air/United States Army Air Forces/Soviet Air Force/Air Force of Polish government-in-exile/Air Force of Czechoslovak government-in-exile/Royal Netherlands Air Force/Belgian Air Component
+     Blue: Lufutwaffe/Regia Aeronautica/Royal Hungarian Air Force/Royal Romanian Air Force/Finissh Air Force/Slovak Air Force/Bulgarian Air Force/Air Force of the Independent State of Croatia
+     *Mission files and configuration files must be compatible with your own extensions. Please refer to the included sample missions.
 
 Items that can be selected and set commonly in 1. 2.
- - Ability to convert and import existing mission files
- - Max Additional Air Operations [1-12]
- - Max Additional Ground Operations [10-300]
- - Random Air Group Spawn Location [Player/Friendly/Enemy]
- - Automatically add Air Groups (this adds to Random if there are few AirGroups)
- - Automatically Ground Groups / Stationary Units <- v0.6.0　
- - Keep nums of Groups/Units (Dynamic Spawn) <- v0.7.0
- - Time(Spawn delay) 15-1800[sec] [Friendly/Enemy]
- - Auto re-Arm (bullets only) <- v0.5.6
- - Auto re-Fuel <- v0.5.6
- - Track Recording <- v0.5.6
- - AI Air Group Skill <- v0.5.10 
- - AI Ship Skill <- v0.6.0
- - Add Random Ground units <- v0.6.0
- - Ground Unit Setting <- v0.6.0
- - Unit Nums <- v0.6.0
- - Convert Generic type <- v0.6.0
- - Save/Load general settings <- v0.6.0
+ - Ability to convert and import existing mission files
+ - Max Additional Air Operations [1-12]
+ - Max Additional Ground Operations [10-300]
+ - Random Air Group Spawn Location [Player/Friendly/Enemy]
+ - Automatically add Air Groups (this adds to Random if there are few AirGroups)
+ - Automatically Ground Groups / Stationary Units <- v0.6.0　
+ - Keep nums of Groups/Units (Dynamic Spawn) <- v0.7.0
+ - Time(Spawn delay) 15-1800[sec] [Friendly/Enemy]
+ - Auto re-Arm (bullets only) <- v0.5.6
+ - Auto re-Fuel <- v0.5.6
+ - Track Recording <- v0.5.6
+ - AI Air Group Skill <- v0.5.10 
+ - AI Ship Skill <- v0.6.0
+ - Add Random Ground units <- v0.6.0
+ - Ground Unit Setting <- v0.6.0
+ - Unit Nums <- v0.6.0
+ - Convert Generic type <- v0.6.0
+ - Save/Load general settings <- v0.6.0
 
 Sample mission (7 mission files)
- - Adlerangriff - Royal Air Force/Lufutwaffe
- - Cross v Round.Tobruk - [*] All Air Forces
- - Isles of Doom.Tobruk - [*] Royal Air Force/Armee de l'air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica
- - Kanalkampf - Royal Air Force/Lufutwaffe
- - Steppe.Tobruk - [*] All Air Forces
- - Supply Wars - Royal Air Force/Lufutwaffe/Regia Aeronautica
- - Supply Wars.Tobruk - [*] Royal Air Force/Armee de l'air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica
+ - Adlerangriff - Royal Air Force/Lufutwaffe
+ - Cross v Round.Tobruk - [*] All Air Forces
+ - Isles of Doom.Tobruk - [*] Royal Air Force/Armee de l'air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica
+ - Kanalkampf - Royal Air Force/Lufutwaffe
+ - Steppe.Tobruk - [*] All Air Forces
+ - Supply Wars - Royal Air Force/Lufutwaffe/Regia Aeronautica
+ - Supply Wars.Tobruk - [*] Royal Air Force/Armee de l'air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica
 [*]Requires Tobruk DLC
 
 I have not been able to confirm whether this will work in any environment, but I will describe the environment in which it actually worked.
 OS: Windows 10 x64 Home (Development) latest official MS patch / Core i7-3770 & GTX 1050 Ti
-    Windows 11 Home (Test & Play) latest official MS patch
+    Windows 11 Home (Test & Play) latest official MS patch
 Software: IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings(DLC) - English Langauage
 Display Resolution: 1920x1080
 
 A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings
+
 Official website: https://github.com/silkyskyj/il2dce
+
 *The latest source code and change history are all publicly available.
 
 Original: https://code.google.com/archive/p/il2dce/
@@ -142,34 +141,33 @@ Battle Result (v0.6.0)
 
 Dynamic Quick Mission (v0.7.1)
 
-
 [Default install location]
-Module: C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE
-  conf.ini(Configuration file): C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE\conf.ini
+Module: C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE
+  conf.ini(Configuration file): C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE\conf.ini
 
 logs: C:\Users\<UserName>\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\missions\IL2DCE
-  il2dce.log (Errors, etc.)
-  Convert.log (Mission import)
+  il2dce.log (Errors, etc.)
+  Convert.log (Mission import)
 
-Progress of each campaign, career, etc. : C:\Users\<UserName>\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\mission\IL2DCE
+Progress of each campaign, career, etc. : C:\Users\<UserName>\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\mission\IL2DCE
 
 *<UserName>: your windows user account name
-*How to find settings value in the folder: To search, use the Windows findstr command or an editor that supports Grep, such as Notepad++.
+*How to find settings value in the folder: To search, use the Windows findstr command or an editor that supports Grep, such as Notepad++.
 
-*Default folder and file structure (Program Files)
+* Default folder and file structure (Program Files)
 C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\AddIns
- IL2DCE.GameSingle.xml
- IL2DCE.QuickMission.xml
+ IL2DCE.GameSingle.xml
+ IL2DCE.QuickMission.xml
 
 C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE
 <DIR> Campaigns
- conf.ini
- IL2DCE.dll
- IL2DCE.Game.dll
- IL2DCE.Mission.dll
- IL2DCE.Pages.dll
- LICENSE
- 
+ conf.ini
+ IL2DCE.dll
+ IL2DCE.Game.dll
+ IL2DCE.Mission.dll
+ IL2DCE.Pages.dll
+ LICENSE
+
 [Reporting Bug]
 When reporting bug, please include the following information:
 - CloD version
@@ -193,8 +191,9 @@ For currently supported Windows environments, anyone can customize it using comm
 
 [About the term "Dynamic campaign" and the system]
 
-The original authors' discussions on other forums regarding the Dynamic campaign can be found here. I respect the authors' contributions and use them as is. Please note that I will not be discussing this matter. (*the original source code has been open for 14 years).
+The original authors' discussions on other forums regarding the Dynamic campaign can be found here. I respect the authors' contributions and use them as is. Please note that I will not be discussing this matter. (*the original source code has been open for 14 years).
 http://forum.fulqrumpublishing.com/showthread.php?p=405610
 
 [Upcoming features]
+
 -
