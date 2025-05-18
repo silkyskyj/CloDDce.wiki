@@ -59,12 +59,14 @@ I'm very sorry, but please use this product only if you understand these points.
  - Rank
  - PilotName
  - Campaign (mission file for IL2DCE)
+ - Campaign Mode (Repeat/Progress/Random/...) <- v0.7.2
  - Air Group
  - Filter display function for existing career list (Filter Army/Air Force/Campaign/StrictMode/Playabe/Aircraft & Sort Logic) <- v0.6.4 Update
  - Strict Mode <- v0.6.0
  - Spawn Parked <- v0.6.0
  - Initial AirGroup Skill (system default or custom skills) 19 in total + user-defined (can be set in il2dce's conf.ini file) <- v0.6.0
  - Progress (AnyTime/Daily/AnyDay/AnyDayAnyTime) <- v0.6.0
+ - Battle start time range <- v0.7.2
 
 2. The following items can be selected and set in Dynamic Quick Mission.
  - Campaign (mission file for IL2DCE)
@@ -79,6 +81,7 @@ I'm very sorry, but please use this product only if you understand these points.
  - Spawn type [idle/Parked/AirStart(Altitude)]
  - Spawn Speed
  - Fuel % value (5% increments)
+ - Date <- v0.7.2
  - Time
  - Weather
  - Cloud Altitude
@@ -89,7 +92,7 @@ I'm very sorry, but please use this product only if you understand these points.
   *Mission files and configuration files must be compatible with your own extensions. Please refer to the included sample missions.
 
 Items that can be selected and set commonly in 1. 2.
- - Ability to convert and import existing mission files
+ - Ability to convert and import existing mission files & campaign <- v0.7.2 (campaign)
  - Max Additional Air Operations [1-12]
  - Max Additional Ground Operations [10-300]
  - Random Air Group Spawn Location [Player/Friendly/Enemy]
