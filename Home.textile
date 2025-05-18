@@ -187,7 +187,7 @@ The original authors' discussions on other forums regarding the Dynamic campaign
 *[Upcoming features]*
 -
 
-*[Relation Links]*
+*[Related links]*
 A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings
 
 Official website: "https://github.com/silkyskyj/il2dce":https://github.com/silkyskyj/il2dce
