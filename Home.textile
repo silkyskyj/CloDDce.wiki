@@ -17,6 +17,7 @@ Fixed:
 (v0.7.2) I recommend importing standard CloD campaigns as a campaign rather than as individual mission files. (As the number of missions and folders increases, the UI may become slower)
 *Missions without front markers that use non-Channel maps cannot be converted and imported.
 *Campaign Mode end conditions: After the last campaign mission is completed in Progress Mode, and after the end date of the set period in other modes.
+*IL2DCE is designed to generate missions based on the selected AirGroup, so it does not support Progress-type campaigns that change the AirGroup.
 
 *In an existing campaign, the new settings will take effect from the next after next campaign mission. The next campaign mission will be created with the previous settings.
 *On battle results page, the results of each battle will be merged and saved after you press the Next button. If you press the Back button, they will not be saved.
