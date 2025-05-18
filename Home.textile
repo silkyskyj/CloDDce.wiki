@@ -23,6 +23,7 @@ Fixed:
 *[CurrentBugs]*
  - The mission conversion and import function should error out missions with duplicate squadrons, but imports them as a success. (In IL2DCE, the number of Flights is set randomly, so only one AirGroup can participate in one Squadron.)
 
+*[Overview]*
 This is the silkyskyj version of IL2DCE.
 
 IL2DCE was created and released by the original author, Stefan Rothdach, in 2011 and has been customized since.
@@ -111,31 +112,25 @@ Sample mission (7 mission files)
  - Supply Wars.Tobruk - *Royal Air Force/Armee de l'air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica
  *Requires Tobruk DLC
 
+*[System Requirements]*
 I have not been able to confirm whether this will work in any environment, but I will describe the environment in which it actually worked.
 OS: Windows 10 x64 Home (Development) latest official MS patch / Core i7-3770 & GTX 1050 Ti
     Windows 11 Home (Test & Play) latest official MS patch
 Software: IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings(DLC) - English Langauage
 Display Resolution: 1920x1080
 
-A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings
-
-Official website: "https://github.com/silkyskyj/il2dce":https://github.com/silkyskyj/il2dce
-*The latest source code and change history are all publicly available.
-
-Original: "https://code.google.com/archive/p/il2dce/":https://code.google.com/archive/p/il2dce/
-Install: "https://code.google.com/archive/p/il2dce/wikis/Install_Instructions.wiki":https://code.google.com/archive/p/il2dce/wikis/Install_Instructions.wiki (+ Blitz edition: "https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/":https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/ )
-Campaign Creation Instructions: "https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki":https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki
-
 *[Addin Image]*
-
 Select Career [Dynamic Campaign] (v0.7.1)
+!https://1drv.ms/f/c/538de3d97d257b91/EpEtEAkJxktPmIAhvdK2vLUBRyQdvmMcYnMUyjoX0NhJkg!
 
 New Career [Dynamic Campaign] (v0.7.1)
+!https://1drv.ms/f/c/538de3d97d257b91/EpEtEAkJxktPmIAhvdK2vLUBRyQdvmMcYnMUyjoX0NhJkg!
 
 Battle Result (v0.6.0)
+!https://1drv.ms/f/c/538de3d97d257b91/EpEtEAkJxktPmIAhvdK2vLUBRyQdvmMcYnMUyjoX0NhJkg!
 
 Dynamic Quick Mission (v0.7.1)
-!https://1drv.ms/i/c/538de3d97d257b91/IQTVTRHkhwSEQ7UlQ7lf7GncAYBAVSzRBbV7-hM0JLc119g?width=1024!
+!https://1drv.ms/f/c/538de3d97d257b91/EpEtEAkJxktPmIAhvdK2vLUBRyQdvmMcYnMUyjoX0NhJkg!
 
 *[Default install location]*
 Module: C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE
@@ -178,7 +173,7 @@ When reporting bug, please include the following information:
 
 *Even if you post an issue, if this information is not provided, I will likely ignore it, as we will not be able to stop development and allocate the time to investigate. I appreciate your understanding on this point.
 
-[Regarding feature requests]
+*[Regarding feature requests]*
 sorry, but I'm not currently accepting feature requests.
 The features to be added and the content to be modified are decided based on information from past forum posts and new features, taking into account time costs and ease of implementation. Thank you for your understanding.
 
@@ -191,3 +186,14 @@ The original authors' discussions on other forums regarding the Dynamic campaign
 
 *[Upcoming features]*
 -
+
+*[Relation Links]*
+A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings
+
+Official website: "https://github.com/silkyskyj/il2dce":https://github.com/silkyskyj/il2dce
+*The latest source code and change history are all publicly available.
+
+Original: "https://code.google.com/archive/p/il2dce/":https://code.google.com/archive/p/il2dce/
+Install: "https://code.google.com/archive/p/il2dce/wikis/Install_Instructions.wiki":https://code.google.com/archive/p/il2dce/wikis/Install_Instructions.wiki (+ Blitz edition: "https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/":https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/ )
+Campaign Creation Instructions: "https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki":https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki
+
