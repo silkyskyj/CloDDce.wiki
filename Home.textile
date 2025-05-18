@@ -134,7 +134,7 @@ Dynamic Quick Mission (v0.7.1)
 
 *[Default install location]*
 Module: C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE
-  conf.ini(Configuration file): C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE\conf.ini
+  conf.ini (Configuration file)
 
 Logs: C:\Users\[UserName]\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\missions\IL2DCE
   il2dce.log (Errors, etc.)
