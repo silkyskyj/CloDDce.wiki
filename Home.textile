@@ -130,7 +130,7 @@ Software: IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings(DLC) - English La
 Display Resolution: 1920x1080
 
 *[Addin Image]*
-Select Career [Dynamic Campaign] (v0.7.1)
+Select Career [Dynamic Campaign] (v0.7.3)
 "https://1drv.ms/i/c/538de3d97d257b91/IQTxw6-zXY18S7p-4rsHSpenAVaRrlE1iBPzBDNFWM2djfE?width=1920&height=1080":https://1drv.ms/i/c/538de3d97d257b91/IQTxw6-zXY18S7p-4rsHSpenAVaRrlE1iBPzBDNFWM2djfE?width=1920&height=1080
 
 New Career [Dynamic Campaign] (v0.7.3)
