@@ -109,6 +109,7 @@ Items that can be selected and set commonly in 1. 2.
  - Unit Nums <- v0.6.0
  - Convert Generic type <- v0.6.0
  - Save/Load general settings <- v0.6.0
+ - Change map season (change map by date)  <- v0.7.2 (in ini file)
 
 Sample mission (8 mission files)
  - Adlerangriff - Royal Air Force/Lufutwaffe
