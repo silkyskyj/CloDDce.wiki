@@ -169,6 +169,9 @@ C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Bli
  IL2DCE.Pages.dll
  LICENSE
 
+*[CloD Log]*
+C:\Users\[UserName]\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\log.txt
+
 *[Reporting Bug]*
 When reporting bug, please include the following information:
 - CloD version
