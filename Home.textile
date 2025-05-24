@@ -187,8 +187,10 @@ When reporting bug, please include the following information:
 sorry, but I'm not currently accepting feature requests.
 The features to be added and the content to be modified are decided based on information from past forum posts and new features, taking into account time costs and ease of implementation. Thank you for your understanding.
 
-If you want your favorite functions or specifications, please use your time to customize it to your liking according to the AGPL (free of charge) or ask a specialist. Sorry, but I am not currently accepting requests from overseas, whether paid or free. (Laws and tax systems are different)
+If you want your favorite functions or specifications, please use your time to customize it to your liking according to the AGPL (free of charge) or ask a specialist. 
 For currently supported Windows environments, anyone can customize it using command line and Notepad without installing anything.(I recommend using development tools).
+Sorry, but I am not currently accepting requests from overseas, whether paid or free. (Laws and tax systems are different)
+If it is C# using WPF in a Windows environment like this time, I recommend you contact the Microsoft support section, which is a specialist. There should be contact points all over the world. I can't speak English at all, but I used to work full-time as a partner employee for one product in the regional consulting services department. I don't think they will turn down a request from someone who wants to buy time with money.
 
 *[About the term "Dynamic campaign" and the system]*
 The original authors' discussions on other forums regarding the Dynamic campaign can be found here. I respect the authors' contributions and use them as is. Please note that I will not be discussing this matter. (*the original source code has been open for 14 years).
