@@ -1,23 +1,19 @@
-A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings Release (Current Version 0.7.2 05/18/2025) 
+A dynamic campaign engine & dynamic mission for IL-2 Sturmovik: Cliffs of Dover Blitz + Desert Wings Release (Current Version 0.7.3 05/24/2025) 
 "https://github.com/silkyskyj/il2dce/releases":https://github.com/silkyskyj/il2dce/releases
 
 Added:
-  * Campaign Progress Mode(and Random/Repeat).
-  * Ability to convert and import standard CloD campaigns.
-  * Maps change depending on the battle date (the English_Channel_1940/Autumn/Winter map season changes in the attached sample and convert/import mission).
-  * select battle start time range in Dynamic campaign page.
-  * select date in Dynamic Quick Mission page.
+  * Ability to continue campaigns even if the player's AirGroup is not present in the ongoing mission file of the campaign.
 
 Changed:
-  * Mission Import & Conversion Logic(Weapons info is null case/Duplicate Squadron).
+  * Save and load the period set when creating a new campaign to a carrier file.
 
 Fixed:
-  * Some minor issues.
+  * "Collection has been modified; enumeration operation may not execute" error when generating a mission.
+  * Other minor bug fixes.
 
 (v0.7.2) I recommend importing standard CloD campaigns as a campaign rather than as individual mission files. (As the number of missions and folders increases, the UI may become slower)
 *Missions without front markers that use non-Channel maps cannot be converted and imported.
 *Campaign mode end condition: In Progress Mode, it is after the last campaign mission is completed or after the end date of the period. In other modes, it is after the end date of the set period.
-*IL2DCE is designed to generate missions based on the selected AirGroup, so it does not support Progress-type campaigns that change the AirGroup.
 
 *In an existing campaign, the new settings will take effect from the next after next campaign mission. The next campaign mission will be created with the previous settings.
 *On battle results page, the results of each battle will be merged and saved after you press the Next button. If you press the Back button, they will not be saved.
@@ -114,7 +110,7 @@ Items that can be selected and set commonly in 1. 2.
  - Convert Generic type <- v0.6.0
  - Save/Load general settings <- v0.6.0
 
-Sample mission (7 mission files)
+Sample mission (8 mission files)
  - Adlerangriff - Royal Air Force/Lufutwaffe
  - Cross v Round.Tobruk - *All Air Forces
  - Isles of Doom.Tobruk - *Royal Air Force/Armee de l'air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica
