@@ -5,7 +5,7 @@ Added:
   * Ability to continue campaigns even if the player's AirGroup is not present in the ongoing mission file of the campaign.
 
 Changed:
-  * Save and load the period set when creating a new campaign to a carrier file.
+  * Save and load the period set when creating a new campaign to a Career file.
 
 Fixed:
   * "Collection has been modified; enumeration operation may not execute" error when generating a mission.
