@@ -131,16 +131,16 @@ Display Resolution: 1920x1080
 
 *[Addin Image]*
 Select Career [Dynamic Campaign] (v0.7.1)
-!https://1drv.ms/i/c/538de3d97d257b91/IQSSDfTaJibkR7rtSPkqA5MPAeFlae9i9vJG40bPhRBYdbs?width=1024!
+"https://1drv.ms/i/c/538de3d97d257b91/IQTxw6-zXY18S7p-4rsHSpenAVaRrlE1iBPzBDNFWM2djfE?width=1920&height=1080":https://1drv.ms/i/c/538de3d97d257b91/IQTxw6-zXY18S7p-4rsHSpenAVaRrlE1iBPzBDNFWM2djfE?width=1920&height=1080
 
-New Career [Dynamic Campaign] (v0.7.1)
-!https://1drv.ms/i/c/538de3d97d257b91/IQSIMnJORDE7RJMr63-8q7e8Ad2pi6-0mcjjgPyMuwuKZH8?width=1024!
+New Career [Dynamic Campaign] (v0.7.3)
+"https://1drv.ms/i/c/538de3d97d257b91/IQQynlq-4DHDQbpchfmmIbE1AY5Krlaz6_xsAp2_4z0D96A?width=1920&height=1080":https://1drv.ms/i/c/538de3d97d257b91/IQQynlq-4DHDQbpchfmmIbE1AY5Krlaz6_xsAp2_4z0D96A?width=1920&height=1080
 
 Battle Result (v0.6.0)
-!https://1drv.ms/i/c/538de3d97d257b91/IQQxFr1IVdlkQIobdF4EGdzfARTX4ZmAR3gIx539EEjaKWM?width=1024!
+"https://1drv.ms/i/c/538de3d97d257b91/IQQxFr1IVdlkQIobdF4EGdzfARTX4ZmAR3gIx539EEjaKWM?width=960&height=540":https://1drv.ms/i/c/538de3d97d257b91/IQQxFr1IVdlkQIobdF4EGdzfARTX4ZmAR3gIx539EEjaKWM?width=960&height=540
 
-Dynamic Quick Mission (v0.7.1)
-!https://1drv.ms/i/c/538de3d97d257b91/IQTVTRHkhwSEQ7UlQ7lf7GncAXVLsauEN_SOZqH8dIBJo3I?width=1024!
+Dynamic Quick Mission (v0.7.3)
+"https://1drv.ms/i/c/538de3d97d257b91/IQTJQKwbrGVLQoGyb9gy68HnAZUGHhZ1ApHeGGhdmYezhGw?width=1920&height=1080":https://1drv.ms/i/c/538de3d97d257b91/IQTJQKwbrGVLQoGyb9gy68HnAZUGHhZ1ApHeGGhdmYezhGw?width=1920&height=1080
 
 *[Default install location]*
 Module: C:\Program Files (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE
