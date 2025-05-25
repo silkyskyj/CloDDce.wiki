@@ -6,7 +6,7 @@ Sturmovik: Cliffs of Dover Blitz + Desert Wings</H3>
 [ Current Version 0.7.3 (05/24/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
 </p>
 
-<p><a href="#LatestInfo">Latest Info</a> / <a href="#CurrentBugs">CurrentBugs</a> / 
+<p><a href="#LatestInfo">Latest Info</a> / <a href="#CurrentBugs">Current Bugs</a> / 
 <a href="#Overview">Overview</a> / <a href="#Mainfunctions">Main functions</a> / 
 <a href="#Samplemission">Sample mission</a> / <a href="#SystemRequirements">System 
 Requirements </a>/ <a href="#Defaultinstalllocation">Default instal llocation</a> / 
