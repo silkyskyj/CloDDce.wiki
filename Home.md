@@ -11,8 +11,10 @@ Requirements </a>/ <a href="#Defaultinstalllocation">Defaultinstalllocation</a> 
 <a href="#Requests">Requests</a> / 
 <a href="#Upcomingfeatures">Upcomingfeatures</a> / <a href="#Relatedlinks">
 Relatedlinks</a></p>
+<br>
 
 <p><strong>[<a name="LatestInfo">Latest Info</a>]</strong></p>
+
 Added:
 <br>&nbsp; Ability to continue campaigns even if the player’s AirGroup is not 
 	present in the ongoing mission file of the campaign.
@@ -21,6 +23,7 @@ Added:
 	file.<br><br>Fixed:
 <br>&nbsp; “Collection has been modified; enumeration operation may not execute” 
 	error when generating a mission.<br>&nbsp; Other minor bug fixes.
+<br>
 
 <p>(v0.7.2) I recommend importing standard CloD campaigns as a campaign 
 rather than as individual mission files. (As the number of missions and folders 
