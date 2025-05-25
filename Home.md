@@ -1,19 +1,4 @@
 <html>
-
-<head>
-<style type="text/css">
-.auto-style1 {
-	text-align: right;
-}
-.auto-style2 {
-	font-size: large;
-}
-.auto-style3 {
-	color: #FF0000;
-}
-</style>
-</head>
-
 <body>
 <p class="auto-style2">A dynamic campaign engine &amp; dynamic mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + Desert Wings</p>
