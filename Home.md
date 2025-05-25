@@ -1,51 +1,76 @@
 <html>
+
+<head>
+<style type="text/css">
+.auto-style1 {
+	text-align: right;
+}
+.auto-style2 {
+	font-size: large;
+}
+.auto-style3 {
+	color: #FF0000;
+}
+</style>
+</head>
+
 <body>
-<p>A dynamic campaign engine &amp; dynamic mission for IL-2 Sturmovik: Cliffs of 
-Dover Blitz + Desert Wings Release <br>(Current Version 0.7.3 05/24/2025) 
-https://github.com/silkyskyj/il2dce/releases<br><br>Added:</p>
-<ul>
-	<li>Ability to continue campaigns even if the player’s AirGroup is not 
-	present in the ongoing mission file of the campaign.</li>
-</ul>
-<p>Changed:</p>
-<ul>
-	<li>Save and load the period set when creating a new campaign to a Career 
-	file.</li>
-</ul>
-<p>Fixed:</p>
-<ul>
-	<li>“Collection has been modified; enumeration operation may not execute” 
-	error when generating a mission.</li>
-	<li>Other minor bug fixes.</li>
-</ul>
-<p><br>(v0.7.2) I recommend importing standard CloD campaigns as a campaign 
+<p class="auto-style2">A dynamic campaign engine &amp; dynamic mission for IL-2 
+Sturmovik: Cliffs of Dover Blitz + Desert Wings</p>
+<p class="auto-style1">[ Current Version 0.7.3 (05/24/2025)
+<a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]<br> </p>
+<p><a href="#Latest Info">Latest Info</a> / <a href="#Current Bugs">Current Bugs</a> / 
+<a href="#Overview">Overview</a> / <a href="#Main functions">Main functions</a> / 
+<a href="#Sample mission">Sample mission</a> / <a href="#System Requirements">System 
+Requirements </a>/ <a href="#Default install location">Default install location</a> / 
+<a href="#CloD Log">CloD Log</a> / <a href="#Reporting Bug">Reporting Bug</a> / 
+<a href="#Requests">Requests</a> / 
+<a href="#Upcoming features">Upcoming features</a> / <a href="#Related links">Related links</a></p>
+<p><strong>[<a name="Latest Info">Latest Info</a>]</strong></p>
+
+Added:
+<br>&nbsp; Ability to continue campaigns even if the player’s AirGroup is not 
+	present in the ongoing mission file of the campaign.
+<br><br>Changed:
+<br>&nbsp; Save and load the period set when creating a new campaign to a Career 
+	file.<br><br>Fixed:
+<br>&nbsp; “Collection has been modified; enumeration operation may not execute” 
+	error when generating a mission.<br>&nbsp; Other minor bug fixes.
+
+<p>(v0.7.2) I recommend importing standard CloD campaigns as a campaign 
 rather than as individual mission files. (As the number of missions and folders 
 increases, the UI may become slower)</p>
-<p>*Missions without front markers that use non-Channel maps cannot be converted 
-and imported.<br>*Campaign mode end condition: In Progress Mode, it is after the 
+<p><span class="auto-style3">*Missions without front markers that use non-Channel maps cannot be converted 
+and imported.</span><br class="auto-style3"><span class="auto-style3">*Campaign mode end condition: In Progress Mode, it is after the 
 last campaign mission is completed or after the end date of the period. In other 
-modes, it is after the end date of the set period.<br><br>*In an existing 
+modes, it is after the end date of the set period.</span><br class="auto-style3">
+<br class="auto-style3"><span class="auto-style3">*In an existing 
 campaign, the new settings will take effect from the next after next campaign 
-mission. The next campaign mission will be created with the previous settings.<br>
-*On battle results page, the results of each battle will be merged and saved 
+mission. The next campaign mission will be created with the previous settings.</span><br class="auto-style3">
+<span class="auto-style3">*On battle results page, the results of each battle will be merged and saved 
 after you press the Next button. If you press the Back button, they will not be 
-saved.<br>*There are cases where files are not properly overwritten by the 
+saved.</span><br class="auto-style3"><span class="auto-style3">*There are cases where files are not properly overwritten by the 
 installer. I recommend uninstalling the old version → deleting the IL2DCE folder 
-in Program Files → reinstalling.<br>*please re-import any mission files that you 
-have previously imported.<br>*[Kill count may differ from game default] sorry, 
+in Program Files → reinstalling.</span><br class="auto-style3">
+<span class="auto-style3">*please re-import any mission files that you 
+have previously imported.</span><br class="auto-style3">
+<span class="auto-style3">*[Kill count may differ from game default] sorry, 
 since the method for counting the number of kills in the game has not been made 
 public, we cannot guarantee that the numbers will be the same. The calculation 
 method is different.This is the current specification of IL2DCE. If you don’t 
-like this number, please use CloD PlayerStat API statType 1. <br><br>04/22/2025 
+like this number, please use CloD PlayerStat API statType 1. </span> 
+<br class="auto-style3"><br class="auto-style3"><span class="auto-style3">04/22/2025 
 In the future, please refrain from posting any bugs or similar posts that have 
 no evidence of the bugs described in this topic, as I cannot determine whether 
 they are bugs, misunderstandings, or other reasons. If you post something like 
 that or if you do not understand that it is AGPL, I may hide it, so we 
-appreciate your understanding.<br><br>*If there is a release, it will be done on 
+appreciate your understanding.</span><br class="auto-style3"><br>*If there is a release, it will be done on 
 the weekend. If there is a problem, please revert to the old version and use it 
-for a while.<br><br><strong>[CurrentBugs]</strong><br>
+for a while.<br><br>
+<strong>[<a name="Current Bugs">Current Bugs</a>]</strong><br>
 <a href="https://github.com/silkyskyj/il2dce/labels/bug">
-https://github.com/silkyskyj/il2dce/labels/bug</a><br><br><strong>[Overview]</strong><br>This is 
+https://github.com/silkyskyj/il2dce/labels/bug</a><br><br>
+<strong>[<a name="Overview">Overview</a>]</strong><br>This is 
 the silkyskyj version of IL2DCE.<br><br>IL2DCE was created and released by the 
 original author, Stefan Rothdach, in 2011 and has been customized since.<br>I 
 have forked the source code and customized it under the AGPL3.0 license terms, 
@@ -65,7 +90,7 @@ to inquiries, or explanations of features.<br>I’m very sorry, but please use
 this product only if you understand these points.<br><br>#sorry, I can’t speak 
 English, so I translate or paraphrase everything I read and write. Please 
 understand that there may be some minor mistakes in the expressions.<br><br>
-<strong>[Main functions]</strong></p>
+<strong>[<a name="Main functions">Main functions</a>]</strong></p>
 <p>1. Dynamic Campaign<br>2. Dynamic Quick Misson&nbsp;</p>
 <p>1.&nbsp;In Dynamic Campaign, you can select and set the following items.
 	<br>Career<br>- Army (Red/Blue)<br>- Air Force *<br>- Rank<br>- PilotName<br>- Campaign (mission file for IL2DCE)<br>- Campaign Mode 
@@ -102,7 +127,7 @@ Romanian Air Force/Finissh Air Force/Slovak Air Force/Bulgarian Air Force/Air
 Force of the Independent State of Croatia<br>*Mission files and configuration 
 files must be compatible with your own extensions. Please refer to the included 
 sample missions.</p>
-<strong>[Sample mission]<br><br></strong>(8 mission files)<p>
+<strong>[<a name="Sample mission">Sample mission</a>]<br><br></strong>(8 mission files)<p>
 - Adlerangriff &#8211; Royal Air Force/Lufutwaffe<br>- Cross v Round.Tobruk &#8211; *All Air 
 Forces<br>- Isles of Doom.Tobruk &#8211; *Royal Air Force/Armee de l’air/United States 
 Army Air Forces/Lufutwaffe/Regia Aeronautica<br>- Kanalkampf &#8211; Royal Air 
@@ -111,21 +136,15 @@ Air Force/Lufutwaffe/Regia Aeronautica<br>- Supply Wars.Tobruk &#8211; *Royal Ai
 Force/Armee de l’air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica<br>
 - Transfer &#8211; Royal Air Force/Lufutwaffe (Sample of Multiple mission file &amp; Map 
 Change) &lt;- v0.7.2<br>*Requires Tobruk DLC<br></p>
-<strong>[System Requirements]<br><br></strong>I have not been able to confirm whether this will work in any environment, but I will 
-describe the environment in which it actually worked.<br>OS: Windows 10 x64 Home 
-(Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>Windows 
+<strong>[<a name="System Requirements">System Requirements</a>]<br><br></strong>I have not been able to confirm whether this will work in any environment, but I will 
+describe the environment in which it actually worked.<br>OS:<br>&nbsp; 1. Windows 10 x64 Home 
+(Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>&nbsp; 
+2. Windows 
 11 Home (Test &amp; Play) latest official MS patch<br>Software: IL-2 Sturmovik: 
 Cliffs of Dover Blitz + Desert Wings(DLC) &#8211; English Langauage<br>Display 
-Resolution: 1920×1080<br><br><strong>[Addin Image]<br></strong><br>Select Career [Dynamic Campaign] 
-(v0.7.3)<br>
-https://1drv.ms/i/c/538de3d97d257b91/IQTxw6-zXY18S7p-4rsHSpenAVaRrlE1iBPzBDNFWM2djfE?width=1920&amp;height=1080<br>
-<br>New Career [Dynamic Campaign] (v0.7.3)<br>
-https://1drv.ms/i/c/538de3d97d257b91/IQQynlq-4DHDQbpchfmmIbE1AY5Krlaz6_xsAp2_4z0D96A?width=1920&amp;height=1080<br>
-<br>Battle Result (v0.6.0)<br>
-https://1drv.ms/i/c/538de3d97d257b91/IQQxFr1IVdlkQIobdF4EGdzfARTX4ZmAR3gIx539EEjaKWM?width=960&amp;height=540<br>
-<br>Dynamic Quick Mission (v0.7.3)<br>
-https://1drv.ms/i/c/538de3d97d257b91/IQTJQKwbrGVLQoGyb9gy68HnAZUGHhZ1ApHeGGhdmYezhGw?width=1920&amp;height=1080<br>
-<br><strong>[Default install location]<br></strong><br>Module: C:\Program Files 
+Resolution: 1920×1080<br><br>
+<strong>[<a name="Default install location">Default install location</a>]<br></strong><br>
+Module: C:\Program Files 
 (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE<br>
 conf.ini (Configuration file)<br><br>Logs: C:\Users\[UserName]\Documents\1C 
 SoftClub\il-2 sturmovik cliffs of dover\missions\IL2DCE<br>il2dce.log (Errors, 
@@ -139,9 +158,12 @@ file structure (Program Files)<br>C:\Program Files
 IL2DCE.GameSingle.xml<br>IL2DCE.QuickMission.xml<br><br>C:\Program Files 
 (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE<br>
 [DIR]Campaigns<br>conf.ini<br>IL2DCE.dll<br>IL2DCE.Game.dll<br>
-IL2DCE.Mission.dll<br>IL2DCE.Pages.dll<br>LICENSE<br><br><strong>[CloD Log]</strong><br>
+IL2DCE.Mission.dll<br>IL2DCE.Pages.dll<br>LICENSE<br><br>
+<strong>[<a name="CloD Log">CloD Log</a>]</strong><br>
 C:\Users\[UserName]\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\log.txt<br>
-<br><strong>[Reporting Bug]</strong><br>When reporting bug, please include the following 
+<br>
+<strong>[<a name="Reporting Bug">Reporting Bug</a>]</strong><br>
+When reporting bug, please include the following 
 information:<br>- CloD version<br>- IL2DCE version<br>- CloD language<br>- OS 
 language (system locale)<br>- If you have customized the regional settings in 
 the OS settings, those settings (date, time, calendar, numeric display settings, 
@@ -150,7 +172,8 @@ Information about the campaign or mission file where the bug occurred<br><br>
 *Please include any files or images as evidence<br>*Even if you post an 
 issue, if this information is not provided, I will likely ignore it, as we will 
 not be able to stop development and allocate the time to investigate. I 
-appreciate your understanding on this point.<br><br><strong>[Regarding feature requests]</strong><br>
+appreciate your understanding on this point.<br><br>
+<strong>[Regarding <a name="Requests">feature requests</a>]</strong><br>
 sorry, but I’m not currently accepting feature requests.<br>The features to be 
 added and the content to be modified are decided based on information from past 
 forum posts and new features, taking into account time costs and ease of 
@@ -162,16 +185,15 @@ line and Notepad without installing anything.(I recommend using development
 tools).<br>Sorry, but I am not currently accepting requests from overseas, 
 whether paid or free. (Laws and tax systems are different)<br>If it is C# using 
 WPF in a Windows environment like this time, I recommend you contact the 
-Microsoft support section, which is a specialist. <br><br><strong>[About the term “Dynamic campaign” and the 
-system]</strong><br>The original authors’ discussions on other forums regarding the 
+Microsoft support section, which is a specialist. <br><br>
+<strong>[About the term “<a name="about Dynamic campaign">Dynamic campaign</a>” and the system]</strong><br>The original authors’ discussions on other forums regarding the 
 Dynamic campaign can be found here. I respect the authors’ contributions and use 
 them as is. Please note that I will not be discussing this matter. (*the 
 original source code has been open for 14 years).<br>
 <a href="http://forum.fulqrumpublishing.com/showthread.php?p=405610">http://forum.fulqrumpublishing.com/showthread.php?p=405610</a><br><br>
-<strong>[Upcoming 
-features]</strong><br>
+<strong>[<a name="Upcoming features">Upcoming features</a>]</strong><br>
 <a href="https://github.com/silkyskyj/il2dce/labels/enhancement">https://github.com/silkyskyj/il2dce/labels/enhancement</a><br><br>
-<strong>[Related links]<br></strong>A dynamic campaign engine &amp; dynamic mission for IL-2 
+<strong>[<a name="Related links">Related links</a>]<br></strong>A dynamic campaign engine &amp; dynamic mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + Desert Wings<br><br>Official website: 
 <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>*The latest source code and change 
 history are all publicly available.<br><br>Original: 
@@ -181,7 +203,7 @@ Blitz edition:
 <a href="https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/#findComment-1340096">https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/#findComment-1340096</a> 
 )<br>Campaign Creation Instructions: 
 <a href="https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki">https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki</a><br>
-<hr><br>IL2DCE [Forked by silkyskyj]<br>Copyright &copy; Stefan Rothdach 2011- &amp; 
+<hr>IL2DCE [Forked by silkyskyj]<br>Copyright &copy; Stefan Rothdach 2011- &amp; 
 silkyskyj 2025-<br>silkyskyj <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>Stefan 
 Rothdach <a href="https://github.com/il2dce/il2dc">https://github.com/il2dce/il2dc</a> (
 <a href="https://code.google.com/archive/p/il2dce/">https://code.google.com/archive/p/il2dce/</a> )
