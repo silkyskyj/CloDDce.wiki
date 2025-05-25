@@ -1,19 +1,19 @@
 <html>
 <body>
-<H2>A dynamic campaign engine &amp; dynamic mission for IL-2 
-Sturmovik: Cliffs of Dover Blitz + Desert Wings</H2> 
+<H3>A dynamic campaign engine &amp; dynamic mission for IL-2 
+Sturmovik: Cliffs of Dover Blitz + Desert Wings</H3> 
 <p>
 [ Current Version 0.7.3 (05/24/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
 </p>
 
-<p><a href="#Requests">Requests</a> / <a href="#CurrentBugs">CurrentBugs</a> / 
+<p><a href="#LatestInfo">Latest Info</a> / <a href="#CurrentBugs">CurrentBugs</a> / 
 <a href="#Overview">Overview</a> / <a href="#Main functions">Main functions</a> / 
-<a href="#Samplemission">Samplemission</a> / <a href="#SystemRequirements">System 
-Requirements </a>/ <a href="#Defaultinstalllocation">Defaultinstalllocation</a> / 
-<a href="#CloDLog">CloDLog</a> / <a href="#ReportingBug">ReportingBug</a> / 
+<a href="#Samplemission">Sample mission</a> / <a href="#SystemRequirements">System 
+Requirements </a>/ <a href="#Defaultinstalllocation">Default instal llocation</a> / 
+<a href="#CloDLog">CloDLog</a> / <a href="#ReportingBug">Reporting Bug</a> / 
 <a href="#Requests">Requests</a> / 
-<a href="#Upcomingfeatures">Upcomingfeatures</a> / <a href="#Relatedlinks">
-Relatedlinks</a></p>
+<a href="#Upcomingfeatures">Upcoming features</a> / <a href="#Relatedlinks">
+Related links</a></p>
 <br>
 
 <p><strong>[<a name="LatestInfo">Latest Info</a>]</strong></p>
