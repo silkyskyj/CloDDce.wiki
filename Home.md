@@ -2,7 +2,7 @@
 <body>
 <p class="auto-style2">A dynamic campaign engine &amp; dynamic mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + Desert Wings</p>
-<p class="auto-style1">[ Current Version 0.7.3 (05/24/2025)
+<p>[ Current Version 0.7.3 (05/24/2025)
 <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]<br> </p>
 <p><a href="#Latest Info">Latest Info</a> / <a href="#Current Bugs">Current Bugs</a> / 
 <a href="#Overview">Overview</a> / <a href="#Main functions">Main functions</a> / 
