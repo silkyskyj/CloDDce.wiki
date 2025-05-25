@@ -7,7 +7,7 @@ Sturmovik: Cliffs of Dover Blitz + Desert Wings</H3>
 </p>
 
 <p><a href="#LatestInfo">Latest Info</a> / <a href="#CurrentBugs">CurrentBugs</a> / 
-<a href="#Overview">Overview</a> / <a href="#Main functions">Main functions</a> / 
+<a href="#Overview">Overview</a> / <a href="#Mainfunctions">Main functions</a> / 
 <a href="#Samplemission">Sample mission</a> / <a href="#SystemRequirements">System 
 Requirements </a>/ <a href="#Defaultinstalllocation">Default instal llocation</a> / 
 <a href="#CloDLog">CloDLog</a> / <a href="#ReportingBug">Reporting Bug</a> / 
