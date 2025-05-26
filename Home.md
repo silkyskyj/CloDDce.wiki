@@ -141,11 +141,11 @@ Resolution: 1920×1080<br><br>
 <strong>[<a name="Defaultinstalllocation">Default install location</a>]<br></strong><br>
 Module: C:\Program Files 
 (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE<br>
-conf.ini (Configuration file)<br><br>Logs: C:\Users\<em>(UserName)</em>\Documents\1C 
+conf.ini (Configuration file)<br><br>Logs: C:\Users\(UserName)\Documents\1C 
 SoftClub\il-2 sturmovik cliffs of dover\missions\IL2DCE<br>il2dce.log (Errors, 
 etc.)<br>Convert.log (Mission import)<br><br>Progress of each campaign, career, 
-etc.: C:\Users\<em>(UserName)</em>\Documents\1C SoftClub\il-2 sturmovik cliffs of 
-dover\mission\IL2DCE<br><br>*<em>(UserName)</em>: your windows user account name<br>*How 
+etc.: C:\Users\(UserName)\Documents\1C SoftClub\il-2 sturmovik cliffs of 
+dover\mission\IL2DCE<br><br>*(UserName): your windows user account name<br>*How 
 to find settings value in the folder: To search, use the Windows findstr command 
 or an editor that supports Grep, such as Notepad++.<br><br>*Default folder and 
 file structure (Program Files)<br>C:\Program Files 
@@ -156,7 +156,7 @@ IL2DCE.GameSingle.xml<br>IL2DCE.QuickMission.xml<br><br>C:\Program Files
 IL2DCE.Mission.dll<br>IL2DCE.Pages.dll<br>LICENSE<br><br>
 
 <strong>[<a name="CloDLog">CloD Log</a>]</strong><br>
-C:\Users\<em>(UserName)</em>\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\log.txt<br>
+C:\Users\(UserName)\Documents\1C SoftClub\il-2 sturmovik cliffs of dover\log.txt<br>
 <br>
 
 <strong>[<a name="ReportingBug">Reporting Bug</a>]</strong><br>
