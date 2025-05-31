@@ -28,7 +28,8 @@ Added:
 	error when generating a mission.<br>&nbsp; Other minor bug fixes.
 <br>
 
-<p>(v0.7.2) I recommend importing standard CloD campaigns as a campaign 
+<p>(v0.7.2) Regarding the map change feature based on date, which was added in v0.7.2, the channel map change date is based on the current weather information for the Dover area.
+If you want to customize this date to weather conditions around 1940, change the date part of [Map.Period] in the CampaignInfo.ini file in each campaign folder (Program Files).  I recommend importing standard CloD campaigns as a campaign 
 rather than as individual mission files. (As the number of missions and folders 
 increases, the UI may become slower)</p>
 <p><span class="auto-style3">*Missions without front markers that use non-Channel maps cannot be converted 
