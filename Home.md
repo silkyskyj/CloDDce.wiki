@@ -6,6 +6,9 @@ Sturmovik: Cliffs of Dover Blitz + Desert Wings</H3>
 [ Current Version 0.7.3 (05/24/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
 </p>
 
+06/12/2025 Question for IL2DCE users. About the language you are using in CloD [Survey to 6/21/2025]<br>
+[https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAJB_mOFURjBJSzc4RlJFWkQ1RTdDSDNUSEUyWEpXRi4u](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAJB_mOFURjBJSzc4RlJFWkQ1RTdDSDNUSEUyWEpXRi4u)
+
 <p><a href="#LatestInfo">Latest Info</a> / <a href="#CurrentBugs">Current Bugs</a> / 
 <a href="#Overview">Overview</a> / <a href="#Mainfunctions">Main functions</a> / 
 <a href="#Samplemission">Sample mission</a> / <a href="#SystemRequirements">System 
