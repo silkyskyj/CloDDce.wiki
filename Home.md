@@ -50,7 +50,7 @@ have previously imported.</span><br class="auto-style3">
 since the method for counting the number of kills in the game has not been made 
 public, we cannot guarantee that the numbers will be the same. The calculation 
 method is different.This is the current specification of IL2DCE. If you don’t 
-like this number, please use CloD PlayerStat API statType 1. </span> 
+like this number, please use CloD PlayerStat API statType 1.  (= This kill count is the same as the statistic information displayed on each player's standard CloD screen during multiplayer.) <a href="https://silkyskyjp.blogspot.com/2013/05/il-2-sturmovik-cliffs-of-dover.html">https://silkyskyjp.blogspot.com/2013/05/il-2-sturmovik-cliffs-of-dover.html</a></span> 
 <br class="auto-style3"><br class="auto-style3"><span class="auto-style3">04/22/2025 
 In the future, please refrain from posting any bugs or similar posts that have 
 no evidence of the bugs described in this topic, as I cannot determine whether 
