@@ -1,6 +1,6 @@
 <html>
 <body>
-<H3>A dynamic campaign engine &amp; dynamic mission for IL-2 
+<H3>A dynamic campaign engine &amp; Quick mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + Desert Wings</H3> 
 <p>
 [ Current Version 0.7.3 (05/24/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
@@ -85,7 +85,7 @@ English, so I translate or paraphrase everything I read and write. Please
 understand that there may be some minor mistakes in the expressions.<br><br>
 
 <strong>[<a name="Mainfunctions">Main functions</a>]</strong></p>
-<p>1. Dynamic Campaign<br>2. Dynamic Quick Misson&nbsp;</p>
+<p>1. Dynamic Campaign<br>2. Quick Misson&nbsp;</p>
 <p>1.&nbsp;In Dynamic Campaign, you can select and set the following items.
 	<br>Career<br>- Army (Red/Blue)<br>- Air Force *<br>- Rank<br>- PilotName<br>- Campaign (mission file for IL2DCE)<br>- Campaign Mode 
 (Repeat/Progress/Random/…) &lt;- v0.7.2<br>- Air Group<br>- Filter display function 
@@ -97,8 +97,7 @@ il2dce’s conf.ini file) &lt;- v0.6.0<br>- Progress
 (AnyTime/Daily/AnyDay/AnyDayAnyTime) &lt;- v0.6.0<br>- Battle start time range &lt;- 
 v0.7.2
 </p>
-<p>2.&nbsp;The following items can be selected and set in Dynamic Quick 
-Mission.<br>- Campaign (mission file for IL2DCE)<br>- Army (Red/Blue)<br>- Air 
+<p>2.&nbsp;The following items can be selected and set in Quick Mission.<br>- Campaign (mission file for IL2DCE)<br>- Army (Red/Blue)<br>- Air 
 Force *<br>- Rank<br>- Air Group<br>- Skill (system default or custom skills) 19 
 in total + user-defined (can be set in il2dce’s conf.ini file)<br>- Mission Type<br>- Flight (count &amp; size) &lt;- v0.5.4<br>- Formation &lt;- v0.5.5<br>- Spawn type 
 [idle/Parked/AirStart(Altitude)]<br>- Spawn Speed<br>- Fuel % value (5% 
@@ -196,7 +195,7 @@ original source code has been open for 14 years).<br>
 <strong>[<a name="Upcomingfeatures">Upcoming features</a>]</strong><br>
 <a href="https://github.com/silkyskyj/il2dce/labels/enhancement">https://github.com/silkyskyj/il2dce/labels/enhancement</a><br><br>
 
-<strong>[<a name="Relatedlinks">Related links</a>]<br></strong>A dynamic campaign engine &amp; dynamic mission for IL-2 
+<strong>[<a name="Relatedlinks">Related links</a>]<br></strong>A dynamic campaign engine &amp; Quick mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + Desert Wings<br><br>Official website: 
 <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>*The latest source code and change 
 history are all publicly available.<br><br>Original: 
