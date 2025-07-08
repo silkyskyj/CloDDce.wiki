@@ -1,7 +1,7 @@
 <html>
 <body>
 <H3>A dynamic campaign engine &amp; Quick mission for IL-2 
-Sturmovik: Cliffs of Dover Blitz + Desert Wings</H3> 
+Sturmovik: Cliffs of Dover Blitz + DLC</H3> 
 <p>
 [ Current Version 0.7.3 (05/24/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
 </p>
@@ -136,7 +136,7 @@ describe the environment in which it actually worked.<br>OS:<br>&nbsp; 1. Window
 (Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>&nbsp; 
 2. Windows 
 11 Home (Test &amp; Play) latest official MS patch<br>Software: IL-2 Sturmovik: 
-Cliffs of Dover Blitz + Desert Wings(DLC) &#8211; English Langauage<br>Display 
+Cliffs of Dover Blitz + DLC &#8211; English Langauage<br>Display 
 Resolution: 1920×1080<br><br>
 
 <strong>[<a name="Defaultinstalllocation">Default install location</a>]<br></strong><br>
@@ -196,7 +196,7 @@ original source code has been open for 14 years).<br>
 <a href="https://github.com/silkyskyj/il2dce/labels/enhancement">https://github.com/silkyskyj/il2dce/labels/enhancement</a><br><br>
 
 <strong>[<a name="Relatedlinks">Related links</a>]<br></strong>A dynamic campaign engine &amp; Quick mission for IL-2 
-Sturmovik: Cliffs of Dover Blitz + Desert Wings<br><br>Official website: 
+Sturmovik: Cliffs of Dover Blitz + DLC<br><br>Official website: 
 <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>*The latest source code and change 
 history are all publicly available.<br><br>Original: 
 <a href="https://code.google.com/archive/p/il2dce/">https://code.google.com/archive/p/il2dce/</a><br>Install: 
