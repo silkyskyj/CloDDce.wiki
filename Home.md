@@ -28,6 +28,7 @@ Added:
 	error when generating a mission.<br>&nbsp; Other minor bug fixes.
 <br>
 
+<p>The next major version upgrade release of IL2DCE is scheduled to be after the release of a new version of CloD that includes AI specification updates. ( <a href="https://forum.il2sturmovik.com/topic/39777-single-player-campaigns-translated/page/2/#findComment-1354286">https://forum.il2sturmovik.com/topic/39777-single-player-campaigns-translated/page/2/#findComment-1354286</a> )</p>
 <p>(v0.7.2) Regarding the map change feature based on date, which was added in v0.7.2, the channel map change date is based on the current weather information for the Dover area.
 If you want to customize this date to weather conditions around 1940, change the date part of [Map.Period] in the CampaignInfo.ini file in each campaign folder (Program Files).  I recommend importing standard CloD campaigns as a campaign 
 rather than as individual mission files. (As the number of missions and folders 
