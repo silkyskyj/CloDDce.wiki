@@ -207,7 +207,7 @@ Blitz edition:
 <a href="https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki">https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki</a><br><br>
 <hr>IL2DCE [Forked by silkyskyj]<br>Copyright &copy; Stefan Rothdach 2011- &amp; 
 silkyskyj 2025-<br>silkyskyj <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>Stefan 
-Rothdach <a href="https://github.com/il2dce/il2dce">https://github.com/il2dce/il2dc</a> (
+Rothdach <a href="https://github.com/il2dce/il2dce">https://github.com/il2dce/il2dce</a> (
 <a href="https://code.google.com/archive/p/il2dce/">https://code.google.com/archive/p/il2dce/</a> )
 </body>
 </html>
