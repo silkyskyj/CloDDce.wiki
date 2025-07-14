@@ -1,6 +1,6 @@
 <html>
 <body>
-<H3>A dynamic campaign engine &amp; Quick mission for IL-2 
+<H3>A dynamic campaign engine &amp; quick mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + DLC</H3> 
 <p>
 [ Current Version 0.7.4 (07/14/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
