@@ -60,7 +60,7 @@ for a while.<br><br>
 <a href="https://github.com/silkyskyj/il2dce/labels/bug">
 https://github.com/silkyskyj/il2dce/labels/bug</a><br><br>
 <strong>[<a name="Overview">Overview</a>]</strong><br>This is 
-the silkyskyj version of IL2DCE.<br><br>IL2DCE was created and released by the 
+the silkysky version of IL2DCE.<br><br>IL2DCE was created and released by the 
 original author, Stefan Rothdach, in 2011 and has been customized since.<br>I 
 have forked the source code and customized it under the AGPL3.0 license terms, 
 and am releasing it this time.<br><br>It is important to note that this add-in 
@@ -203,8 +203,8 @@ Blitz edition:
 <a href="https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/#findComment-1340096">https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/#findComment-1340096</a> 
 )<br>Campaign Creation Instructions: 
 <a href="https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki">https://code.google.com/archive/p/il2dce/wikis/Campaign_Creation_Instructions.wiki</a><br><br>
-<hr>IL2DCE [Forked by silkyskyj]<br>Copyright &copy; Stefan Rothdach 2011- &amp; 
-silkyskyj 2025-<br>silkyskyj <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>Stefan 
+<hr>IL2DCE [Forked by silkysky]<br>Copyright &copy; Stefan Rothdach 2011- &amp; 
+silkysky 2025-<br>silkysky <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>Stefan 
 Rothdach <a href="https://github.com/il2dce/il2dce">https://github.com/il2dce/il2dce</a> (
 <a href="https://code.google.com/archive/p/il2dce/">https://code.google.com/archive/p/il2dce/</a> )
 </body>
