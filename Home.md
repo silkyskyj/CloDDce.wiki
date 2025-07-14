@@ -3,7 +3,7 @@
 <H3>A dynamic campaign engine &amp; Quick mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + DLC</H3> 
 <p>
-[ Current Version 0.7.3 (05/24/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
+[ Current Version 0.7.4 (07/14/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
 </p>
 
 <p><a href="#LatestInfo">Latest Info</a> / <a href="#CurrentBugs">Current Bugs</a> / 
@@ -14,18 +14,14 @@ Requirements </a>/ <a href="#Defaultinstalllocation">Default install location</a
 <a href="#Requests">Requests</a> / 
 <a href="#Upcomingfeatures">Upcoming features</a> / <a href="#Relatedlinks">
 Related links</a></p>
-<br>
 
 <p><strong>[<a name="LatestInfo">Latest Info</a>]</strong></p>
 
-Added:
-<br>&nbsp; Ability to continue campaigns even if the player’s AirGroup is not 
-	present in the ongoing mission file of the campaign.
-<br><br>Changed:
-<br>&nbsp; Save and load the period set when creating a new campaign to a Career 
-	file.<br><br>Fixed:
-<br>&nbsp; “Collection has been modified; enumeration operation may not execute” 
-	error when generating a mission.<br>&nbsp; Other minor bug fixes.
+Cumulative Update(CU202507)<br>&nbsp; Fixed:
+<br>&nbsp;&nbsp;&nbsp; The score calculation is wrong when changing sides. <br>&nbsp;&nbsp;&nbsp; 
+A friendly kill may be counted if the player crashes into the ground or dies on 
+their own. <br>&nbsp;&nbsp;&nbsp; HUD messages related to automatic resupply and 
+ammo refilling are displayed on units that include AI other than the player. etc<br>&nbsp; &nbsp; Other minor bug fixes.
 <br>
 
 <p>The next major version upgrade release of IL2DCE is scheduled to be after the release of a new version of CloD that includes AI specification updates. ( <a href="https://forum.il2sturmovik.com/topic/39777-single-player-campaigns-translated/page/2/#findComment-1354286">https://forum.il2sturmovik.com/topic/39777-single-player-campaigns-translated/page/2/#findComment-1354286</a> )</p>
@@ -199,7 +195,9 @@ original source code has been open for 14 years).<br>
 Sturmovik: Cliffs of Dover Blitz + DLC<br><br>Official website: 
 <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>*The latest source code and change 
 history are all publicly available.<br><br>Original: 
-<a href="https://code.google.com/archive/p/il2dce/">https://code.google.com/archive/p/il2dce/</a><br>Install: 
+<a href="https://github.com/il2dce/il2dce">https://github.com/il2dce/il2dce</a> (
+<a href="https://code.google.com/archive/p/il2dce/">https://code.google.com/archive/p/il2dce/</a> )
+<br>Install: 
 <a href="https://code.google.com/archive/p/il2dce/wikis/Install_Instructions.wiki">https://code.google.com/archive/p/il2dce/wikis/Install_Instructions.wiki</a> (+ 
 Blitz edition: 
 <a href="https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/#findComment-1340096">https://forum.il2sturmovik.com/topic/90336-as-a-qmb-is-currently-wip-lets-discuss-what-it-needs-to-be-successful/#findComment-1340096</a> 
