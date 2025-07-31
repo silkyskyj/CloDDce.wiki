@@ -131,6 +131,7 @@ sample missions.</p>
 	<li>Transfer – Royal Air Force/Lufutwaffe (Sample of Multiple mission file &amp; 
 	Map Change) &lt;- v0.7.2</li>
 </ol>
+*Requires Tobruk DLC<br><br>
 <strong>[<a name="SystemRequirements">System Requirements</a>]<br><br></strong>I have not been able to confirm whether this will work in any environment, but I will 
 describe the environment in which it actually worked.<br>OS:<br>&nbsp; 1. Windows 10 x64 Home 
 (Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>&nbsp; 
