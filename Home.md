@@ -1,6 +1,6 @@
 <html>
 <body>
-<H3>A dynamic campaign engine &amp; quick mission for IL-2 
+<H3>A dynamic campaign engine &amp; Quick mission for IL-2 
 Sturmovik: Cliffs of Dover Blitz + DLC</H3> 
 <p>
 [ Current Version 0.7.4 (07/14/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
@@ -117,16 +117,20 @@ Force of the Independent State of Croatia<br>*Mission files and configuration
 files must be compatible with your own extensions. Please refer to the included 
 sample missions.</p>
 
-<strong>[<a name="Samplemission">Sample mission</a>]<br><br></strong>(8 mission files)<p>
-- Adlerangriff &#8211; Royal Air Force/Lufutwaffe<br>- Cross v Round.Tobruk &#8211; *All Air 
-Forces<br>- Isles of Doom.Tobruk &#8211; *Royal Air Force/Armee de l’air/United States 
-Army Air Forces/Lufutwaffe/Regia Aeronautica<br>- Kanalkampf &#8211; Royal Air 
-Force/Lufutwaffe<br>- Steppe.Tobruk &#8211; *All Air Forces<br>- Supply Wars &#8211; Royal 
-Air Force/Lufutwaffe/Regia Aeronautica<br>- Supply Wars.Tobruk &#8211; *Royal Air 
-Force/Armee de l’air/United States Army Air Forces/Lufutwaffe/Regia Aeronautica<br>
-- Transfer &#8211; Royal Air Force/Lufutwaffe (Sample of Multiple mission file &amp; Map 
-Change) &lt;- v0.7.2<br>*Requires Tobruk DLC<br></p>
-
+<strong>[<a name="Samplemission">Sample mission</a>]<br><br></strong>(8 mission files)
+<ol>
+	<li>Adlerangriff – Royal Air Force/Lufutwaffe</li>
+	<li>Cross v Round.Tobruk – *All Air Forces</li>
+	<li>Isles of Doom.Tobruk – *Royal Air Force/Armee de l’air/United States 
+	Army Air Forces/Lufutwaffe/Regia Aeronautica</li>
+	<li>Kanalkampf – Royal Air Force/Lufutwaffe</li>
+	<li>Steppe.Tobruk – *All Air Forces</li>
+	<li>Supply Wars – Royal Air Force/Lufutwaffe/Regia Aeronautica</li>
+	<li>Supply Wars.Tobruk – *Royal Air Force/Armee de l’air/United States Army 
+	Air Forces/Lufutwaffe/Regia Aeronautica</li>
+	<li>Transfer – Royal Air Force/Lufutwaffe (Sample of Multiple mission file &amp; 
+	Map Change) &lt;- v0.7.2</li>
+</ol>
 <strong>[<a name="SystemRequirements">System Requirements</a>]<br><br></strong>I have not been able to confirm whether this will work in any environment, but I will 
 describe the environment in which it actually worked.<br>OS:<br>&nbsp; 1. Windows 10 x64 Home 
 (Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>&nbsp; 
