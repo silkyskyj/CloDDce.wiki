@@ -1,9 +1,9 @@
 <html>
 <body>
 <H3>A dynamic campaign engine &amp; Quick mission for IL-2 
-Sturmovik: Cliffs of Dover Blitz + DLC</H3> 
+Sturmovik: Cliffs of Dover Blitz + DLC, IL-2 Sturmovik: Cliffs of Dover</H3> 
 <p>
-[ Current Version 0.7.4 (07/14/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
+[ Current Version 0.7.5 (08/13/2025) <a href="https://github.com/silkyskyj/il2dce/releases">https://github.com/silkyskyj/il2dce/releases</a> ]
 </p>
 
 <p><a href="#LatestInfo">Latest Info</a> / <a href="#CurrentBugs">Current Bugs</a> / 
@@ -17,13 +17,9 @@ Related links</a></p>
 
 <p><strong>[<a name="LatestInfo">Latest Info</a>]</strong></p>
 
-Cumulative Update(CU202507)<br>&nbsp; Fixed:
-<br>&nbsp;&nbsp;&nbsp; The score calculation is wrong when changing sides. <br>&nbsp;&nbsp;&nbsp; 
-A friendly kill may be counted if the player crashes into the ground or dies on 
-their own. <br>&nbsp;&nbsp;&nbsp; HUD messages related to automatic resupply and 
-ammo refilling are displayed on units that include AI other than the player. etc<br>&nbsp; &nbsp; Other minor bug fixes.
-<br>
-
+Cumulative Update(CU202508)<br><br>&nbsp; Fixed:
+<br>&nbsp;&nbsp;&nbsp; Some minor issues. <br> <br>&nbsp; Added:<br>&nbsp;&nbsp;&nbsp; Original 
+Cliffs of Dover x86 Version (require TFS latest patch)<br>
 <p>The next major version upgrade release of IL2DCE is scheduled to be after the release of a new version of CloD that includes AI specification updates. ( <a href="https://forum.il2sturmovik.com/topic/39777-single-player-campaigns-translated/page/2/#findComment-1354286">https://forum.il2sturmovik.com/topic/39777-single-player-campaigns-translated/page/2/#findComment-1354286</a> )</p>
 <p>(v0.7.2) Regarding the map change feature based on date, which was added in v0.7.2, the channel map change date is based on the current weather information for the Dover area.
 If you want to customize this date to weather conditions around 1940, change the date part of [Map.Period] in the CampaignInfo.ini file in each campaign folder (Program Files).  I recommend importing standard CloD campaigns as a campaign 
@@ -102,7 +98,8 @@ increments)<br>- Date &lt;- v0.7.2<br>- Time<br>- Weather<br>- Cloud Altitude</p
 (campaign)<br>- Max Additional Air Operations [1-12]<br>- Max Additional Ground 
 Operations [10-300]<br>- Random Air Group Spawn Location [Player/Friendly/Enemy]<br>- Automatically add Air Groups (this adds to Random if there are few AirGroups)<br>- Automatically Ground Groups / Stationary Units &lt;- v0.6.0　<br>- Keep nums of 
 Groups/Units (Dynamic Spawn) &lt;- v0.7.0<br>- Time(Spawn delay) 15-1800[sec] 
-[Friendly/Enemy]<br>- Auto re-Arm (bullets only) &lt;- v0.5.6<br>- Auto re-Fuel &lt;- 
+[Friendly/Enemy]<br>- Auto re-Arm (bullets only) *Blizt Edition &lt;- v0.5.6<br>- Auto re-Fuel 
+*Blizt Edition &lt;- 
 v0.5.6<br>- Track Recording &lt;- v0.5.6<br>- AI Air Group Skill &lt;- v0.5.10<br>- 
 Add AI Ship Skill &lt;- v0.6.0<br>- Add Random Ground units &lt;- v0.6.0<br>- Ground 
 Unit Setting &lt;- v0.6.0<br>- Unit Nums &lt;- v0.6.0<br>- Convert Generic type &lt;- 
@@ -117,7 +114,8 @@ Force of the Independent State of Croatia<br>*Mission files and configuration
 files must be compatible with your own extensions. Please refer to the included 
 sample missions.</p>
 
-<strong>[<a name="Samplemission">Sample mission</a>]<br><br></strong>(8 mission files)
+<strong>[<a name="Samplemission">Sample mission</a>]<br><br>&nbsp;</strong>8 mission files 
+(Original Version: 4 mission files)
 <ol>
 	<li>Adlerangriff – Royal Air Force/Lufutwaffe</li>
 	<li>Cross v Round.Tobruk – *All Air Forces</li>
@@ -131,17 +129,25 @@ sample missions.</p>
 	<li>Transfer – Royal Air Force/Lufutwaffe (Sample of Multiple mission file &amp; 
 	Map Change) &lt;- v0.7.2</li>
 </ol>
-*Requires Tobruk DLC<br><br>
+*Requires Blitz &amp; Tobruk DLC<br><br>
 <strong>[<a name="SystemRequirements">System Requirements</a>]<br><br></strong>I have not been able to confirm whether this will work in any environment, but I will 
-describe the environment in which it actually worked.<br>OS:<br>&nbsp; 1. Windows 10 x64 Home 
-(Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>&nbsp; 
+describe the environment in which it actually worked.<br><br>OS:<br>&nbsp;[Blizt 
+Edition]<br>&nbsp; 1. Windows 10 Home 
+x64 (Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>&nbsp; 
 2. Windows 
-11 Home (Test &amp; Play) latest official MS patch<br>Software: IL-2 Sturmovik: 
-Cliffs of Dover Blitz + DLC &#8211; English Langauage<br>Display 
+11 Home (Test &amp; Play) latest official MS patch<br>&nbsp; *Software: IL-2 Sturmovik: 
+Cliffs of Dover Blitz + DLC &#8211; English Langauage<br><br>&nbsp;[Original 
+Edition]<br>&nbsp; 1. Windows 10 Home 
+x64 (Development) latest official MS patch / Core i7-3770 &amp; GTX 1050 Ti<br>&nbsp; 
+2. Windows 
+11 Home (Test &amp; Play) latest official MS patch<br>&nbsp; 3. Windows 7 Home 
+Premium x64 latest official MS patch<br>&nbsp; 4. Windows 7 Home Premium x86 
+latest official MS patch<br>&nbsp;*Software: IL-2 Sturmovik: Cliffs of Dover + 
+TFS latest patch<br>&nbsp;<br>Display 
 Resolution: 1920×1080<br><br>
 
-<strong>[<a name="Defaultinstalllocation">Default install location</a>]<br></strong><br>
-Module: C:\Program Files 
+<strong>[<a name="Defaultinstalllocation">Default install location</a>]<br><br></strong>
+[Blizt Edition] <br>Module: C:\Program Files 
 (x86)\Steam\steamapps\common\IL-2 Sturmovik Cliffs of Dover Blitz\parts\IL2DCE<br>
 conf.ini (Configuration file)<br><br>Logs: C:\Users\USERNAME\Documents\1C 
 SoftClub\il-2 sturmovik cliffs of dover\missions\IL2DCE<br>il2dce.log (Errors, 
@@ -197,7 +203,7 @@ original source code has been open for 14 years).<br>
 <a href="https://github.com/silkyskyj/il2dce/labels/enhancement">https://github.com/silkyskyj/il2dce/labels/enhancement</a><br><br>
 
 <strong>[<a name="Relatedlinks">Related links</a>]<br></strong>A dynamic campaign engine &amp; Quick mission for IL-2 
-Sturmovik: Cliffs of Dover Blitz + DLC<br><br>Official website: 
+Sturmovik: Cliffs of Dover Blitz + DLC, IL-2 Sturmovik: Cliffs of Dover<br><br>Official website: 
 <a href="https://github.com/silkyskyj/il2dce">https://github.com/silkyskyj/il2dce</a><br>*The latest source code and change 
 history are all publicly available.<br><br>Original: 
 <a href="https://github.com/il2dce/il2dce">https://github.com/il2dce/il2dce</a> (
